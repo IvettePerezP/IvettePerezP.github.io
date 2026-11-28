@@ -97,6 +97,10 @@ footer{padding:20px 0 30px;color:var(--soft);font-size:15px;border-top:1px solid
 .links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;background:var(--a1);color:var(--onA);font-weight:700;text-decoration:none;border-radius:var(--rad)}
 .links a:hover{box-shadow:4px 4px 0 var(--a2)}
 .private{display:inline-block;margin-top:14px;font-size:14px;color:var(--soft);border:1px dashed var(--soft);padding:6px 12px;border-radius:var(--rad)}
+.vis.shot{padding:0;justify-content:flex-start;background:var(--panel2)}
+.vis.shot::after{display:none}
+.vis.shot img{display:block;width:100%;height:100%;min-height:280px;object-fit:cover;object-position:top left}
+.links a.ghost{background:transparent;color:var(--ink);border:2px solid var(--a1)}
 .bub{max-width:88%;padding:10px 14px;border-radius:14px;font-size:15px;line-height:1.35}
 .bub.in{background:var(--chip);border-bottom-left-radius:2px}
 .bub.out{align-self:flex-end;background:var(--a1);color:var(--onA);border-bottom-right-radius:2px}
@@ -220,7 +224,7 @@ footer{padding:20px 0 30px;color:var(--soft);font-size:15px;border-top:1px solid
    <ul class="cta">
     <li><a href="mailto:ivetteperez2200@gmail.com"><span>Escríbeme</span></a></li>
     <li><a href="https://www.linkedin.com/in/ivetteperez1" target="_blank" rel="noopener"><span>LinkedIn</span></a></li>
-    <li><a href="https://github.com/IvyGrey22" target="_blank" rel="noopener"><span>GitHub</span></a></li>
+    <li><a href="https://github.com/IvettePerezP" target="_blank" rel="noopener"><span>GitHub</span></a></li>
    </ul>
    <div class="stats">
     <div class="stat"><b>Experiencia</b><span>Freelance desde enero de 2025</span></div>
@@ -237,11 +241,9 @@ footer{padding:20px 0 30px;color:var(--soft);font-size:15px;border-top:1px solid
    <div class="sec-head"><span class="tag coral"><span>01 · Proyectos</span></span><h2 class="display" id="h-proy">Lo que he construido</h2></div>
 
    <article class="proj">
-    <div class="vis" aria-hidden="true">
-     <div class="bub in">Buenas, ¿a cómo el kilo de bistec?</div>
-     <div class="bub out">El bistec está en oferta 🔥. ¿Lo quiere delgado o grueso?</div>
-     <div class="push">🔔 Pedido detectado · cliente nuevo</div>
-     <span class="note">Ilustración del flujo</span>
+    <div class="vis shot">
+     <img src="img/crm.webp" width="1100" height="660" loading="lazy" alt="Panel web del CRM: tabla de productos con precio, oferta, stock, disponibilidad y opciones como bistec delgado o grueso">
+     <span class="note">Panel real · datos de demostración</span>
     </div>
     <div class="body">
      <span class="tag lime"><span>Cliente real · en desarrollo</span></span>
@@ -250,15 +252,14 @@ footer{padding:20px 0 30px;color:var(--soft);font-size:15px;border-top:1px solid
      <p class="role"><b>Rol:</b> Lo diseñé y lo construí: flujos de n8n, prompts de los agentes, panel web, app de avisos y despliegue en un VPS con HTTPS.</p>
      <ul class="nums" aria-label="Cifras"><li>8 flujos de n8n</li><li>5 agentes de IA con revisor</li><li>Difusión en lotes de 20 cada 40 min, solo con opt-in</li></ul>
      <ul class="chips" aria-label="Tecnologías"><li>Python</li><li>WhatsApp Cloud API</li><li>n8n</li><li>Gemini API</li><li>Webhooks</li><li>PostgreSQL</li><li>Docker Compose</li><li>Caddy</li><li>PWA</li></ul>
-     <ul class="links"><li><a href="https://github.com/IvyGrey22/whatsapp-crm-ia" target="_blank" rel="noopener">Código en GitHub</a></li></ul>
+     <ul class="links"><li><a href="https://github.com/IvettePerezP/whatsapp-crm-ia" target="_blank" rel="noopener">Código en GitHub</a></li></ul>
     </div>
    </article>
 
    <article class="proj">
-    <div class="vis" aria-hidden="true">
-     <div class="flow"><span>CV.pdf</span><i>→</i><span>spaCy</span><i>→</i><span>similitud coseno</span><i>→</i><span class="hot">Gemini</span></div>
-     <div class="flow"><i>↳</i><span class="hot">Roles sugeridos</span><span>Ajustes para ATS</span></div>
-     <span class="note">Esquema del análisis</span>
+    <div class="vis shot">
+     <img src="img/cv.webp" width="614" height="680" loading="lazy" alt="Pantalla de CV Optimizer: carga del CV en PDF y campos para pegar las vacantes a analizar">
+     <span class="note">Captura de la app en línea</span>
     </div>
     <div class="body">
      <span class="tag lime"><span>Proyecto de titulación · UTSV</span></span>
@@ -266,7 +267,7 @@ footer{padding:20px 0 30px;color:var(--soft);font-size:15px;border-top:1px solid
      <p>Una app que audita currículums de perfiles de ingeniería bajo criterios ATS: extrae entidades con spaCy, mide qué tanto se parece el CV a la vacante con similitud de coseno y usa Gemini para sugerir roles y cambios concretos.</p>
      <p class="role"><b>Rol:</b> La desarrollé durante mis prácticas profesionales en la UTSV (enero a abril de 2026) y resolví su despliegue: dependencias, estructura del paquete y manejo seguro de la API key.</p>
      <ul class="chips" aria-label="Tecnologías"><li>Python</li><li>Flask</li><li>scikit-learn</li><li>spaCy</li><li>Gemini API</li><li>Render</li><li>Vercel</li></ul>
-     <ul class="links"><li><a href="https://github.com/IvyGrey22/Optimizacion-de-CV-con-IA" target="_blank" rel="noopener">Código en GitHub</a></li></ul>
+     <ul class="links"><li><a href="https://optimizacion-de-cv-con-ia.vercel.app" target="_blank" rel="noopener">Ver demo</a></li><li><a class="ghost" href="https://github.com/IvettePerezP/Optimizacion-de-CV-con-IA" target="_blank" rel="noopener">Código en GitHub</a></li></ul>
     </div>
    </article>
 
@@ -333,7 +334,7 @@ footer{padding:20px 0 30px;color:var(--soft);font-size:15px;border-top:1px solid
     </div>
    </article>
 
-   <div class="more"><span>El resto de mis proyectos está en GitHub.</span><ul class="links"><li><a href="https://github.com/IvyGrey22" target="_blank" rel="noopener">Todo el código en GitHub</a></li></ul></div>
+   <div class="more"><span>El resto de mis proyectos está en GitHub.</span><ul class="links"><li><a href="https://github.com/IvettePerezP" target="_blank" rel="noopener">Todo el código en GitHub</a></li></ul></div>
   </div>
  </section>
 
@@ -394,7 +395,7 @@ footer{padding:20px 0 30px;color:var(--soft);font-size:15px;border-top:1px solid
    <ul class="contact">
     <li><a href="mailto:ivetteperez2200@gmail.com"><b>Correo</b><span>ivetteperez2200@gmail.com</span></a></li>
     <li><a href="https://www.linkedin.com/in/ivetteperez1" target="_blank" rel="noopener"><b>LinkedIn</b><span>linkedin.com/in/ivetteperez1</span></a></li>
-    <li><a href="https://github.com/IvyGrey22" target="_blank" rel="noopener"><b>GitHub</b><span>github.com/IvyGrey22</span></a></li>
+    <li><a href="https://github.com/IvettePerezP" target="_blank" rel="noopener"><b>GitHub</b><span>github.com/IvettePerezP</span></a></li>
    </ul>
   </div>
  </section>
