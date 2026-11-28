@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="es" data-estilo="pausa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ivette Pérez · Desarrolladora de software</title>
+<meta name="description" content="Portafolio de Ivette Pérez, desarrolladora de software en Coatzacoalcos, Veracruz: Python, automatización con n8n, bots de WhatsApp con IA y aplicaciones web.">
+<meta property="og:title" content="Ivette Pérez · Desarrolladora de software">
+<meta property="og:description" content="Python, automatización e integraciones: bots de WhatsApp con IA, flujos en n8n y aplicaciones web para negocios reales.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f081e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23c6f24e'/%3E%3Cpath d='M5 26h7v-7h7v-7h7V5' fill='none' stroke='%23140c26' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,700&family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;700;800&family=IBM+Plex+Mono:wght@400;600&family=Archivo+Narrow:wght@500;700&family=Chakra+Petch:wght@400;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: un portafolio que cambia de piel pero dice lo mismo: concreto y con pruebas
+   IDEA: cada estilo sale del mundo de Ivette: menú de pausa, terminal, plano de mecatrónica, placa de circuito y bitácora
+   PICTURE: arte propio por estilo (terminal-sticker, brazo robótico acotado, pistas de cobre) en lugar de foto
+   COLOUR and TYPE: variables por estilo; Pausa = noche morada, lima y coral con Anton itálica
+   LAYOUT: héroe + secciones; Pausa abre cada sección como pantalla; los demás se leen de corrido */
+:root{--bg:#0f081e;--panel:#241b42;--panel2:#1a1333;--chip:#2c2252;--ink:#f5f6ee;--soft:#c9c4dc;--a1:#c6f24e;--a2:#ff7a66;--onA:#140c26;--line:#3b3163;--sh:#07030f;--dots:#5a48a8;
+ --fdisp:Anton,Impact,"Arial Narrow Bold",sans-serif;--fbody:"Atkinson Hyperlegible",Arial,sans-serif;--fmono:"Space Mono",monospace;--dstyle:italic;--dcase:uppercase;--skew:-10deg;--rad:0px;--hsize:clamp(64px,13vw,130px)}
+[data-estilo=terminal]{--bg:#0a0e0b;--panel:#101812;--panel2:#0d140f;--chip:#152018;--ink:#d8f3dc;--soft:#8fb59a;--a1:#7cf29a;--a2:#ffb454;--onA:#07110a;--line:#24402c;--sh:#000;--dots:#1d3324;
+ --fdisp:"JetBrains Mono",monospace;--fbody:"JetBrains Mono",monospace;--fmono:"JetBrains Mono",monospace;--dstyle:normal;--dcase:none;--skew:0deg;--rad:4px;--hsize:clamp(46px,9vw,96px)}
+[data-estilo=plano]{--bg:#10407a;--panel:#14498a;--panel2:#0d3769;--chip:#0d3769;--ink:#f2f7ff;--soft:#b9cfee;--a1:#ffffff;--a2:#ffd23f;--onA:#10407a;--line:#5f8fcf;--sh:#0a2c57;--dots:#3d6fb0;
+ --fdisp:"Archivo Narrow",sans-serif;--fbody:"IBM Plex Mono",monospace;--fmono:"IBM Plex Mono",monospace;--dstyle:normal;--dcase:uppercase;--skew:0deg;--rad:0px;--hsize:clamp(60px,12vw,124px)}
+[data-estilo=circuito]{--bg:#0b2a20;--panel:#0f372a;--panel2:#0d3025;--chip:#123f30;--ink:#eef6ef;--soft:#a9cbb6;--a1:#e8b04f;--a2:#d9774b;--onA:#1a1205;--line:#2b6a52;--sh:#041a12;--dots:#1f5a44;
+ --fdisp:"Chakra Petch",sans-serif;--fbody:"Chakra Petch",sans-serif;--fmono:"Chakra Petch",monospace;--dstyle:normal;--dcase:uppercase;--skew:0deg;--rad:6px;--hsize:clamp(56px,11vw,118px)}
+[data-estilo=bitacora]{--bg:#f6f5f1;--panel:#ffffff;--panel2:#efede6;--chip:#efede6;--ink:#1c1a24;--soft:#55526a;--a1:#3b2a8a;--a2:#e4572e;--onA:#ffffff;--line:#d9d6cc;--sh:#e4e1d6;--dots:#d9d6cc;
+ --fdisp:"Space Grotesk",sans-serif;--fbody:"Space Grotesk",sans-serif;--fmono:"Space Grotesk",sans-serif;--dstyle:normal;--dcase:none;--skew:0deg;--rad:14px;--hsize:clamp(54px,10vw,104px)}
+[data-estilo=bitacora]{color-scheme:light}
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--fbody);overflow-x:clip;transition:background .25s}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--a1);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--a1);color:var(--onA);padding:8px 14px;z-index:99}.skip:focus{left:8px}
+.display{font-family:var(--fdisp);font-style:var(--dstyle);font-weight:400;text-transform:var(--dcase);letter-spacing:.01em;line-height:1}
+[data-estilo=terminal] .display,[data-estilo=plano] .display,[data-estilo=circuito] .display,[data-estilo=bitacora] .display{font-weight:700;letter-spacing:-.01em}
+.tag{display:inline-block;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:14px;padding:6px 16px;transform:skewX(var(--skew));color:var(--onA);border-radius:var(--rad)}
+[data-estilo=pausa] .tag{font-style:italic}
+.tag>span{display:inline-block;transform:skewX(calc(var(--skew) * -1))}
+.tag.lime{background:var(--a1)}.tag.coral{background:var(--a2);color:var(--onA)}
+[data-estilo=bitacora] .tag{text-transform:none;letter-spacing:0;font-size:15px}
+[data-estilo=bitacora] .tag.coral{color:#fff}
+[data-estilo=plano] .tag.coral,[data-estilo=terminal] .tag.coral{color:#111}
+[data-estilo=terminal] .tag.lime>span::before{content:"# "}
+/* Header */
+header{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:10px max(2vw,10px)}
+[data-estilo=pausa] header{pointer-events:none}[data-estilo=pausa] header>*{pointer-events:auto}
+html:not([data-estilo=pausa]) header{background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;background:var(--bg);padding:6px 16px 6px 8px;transform:skewX(-8deg);box-shadow:6px 6px 0 var(--a2);font-weight:700;font-size:19px}
+[data-estilo=pausa] .logo{font-style:italic}
+.logo>*{transform:skewX(8deg)}
+html:not([data-estilo=pausa]) .logo{transform:none;box-shadow:none;background:transparent;padding:4px}
+html:not([data-estilo=pausa]) .logo>*{transform:none}
+.logo i{width:30px;height:30px;background:var(--a1);display:grid;place-items:center;border-radius:4px}
+.logo i path{stroke:var(--onA)}
+.topnav{display:none;gap:4px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.topnav a{flex:none;text-decoration:none;font-weight:700;padding:8px 12px;border:2px solid transparent;border-radius:var(--rad);white-space:nowrap}
+.topnav a:hover{border-color:var(--a1)}
+[data-estilo=pausa] .topnav a{background:var(--bg);border-color:var(--line)}
+body[data-mode=todo] .topnav{display:flex}
+.tools{margin-left:auto;display:flex;gap:8px;align-items:center}
+.btn,.sel-estilo{font:700 15px var(--fbody);background:var(--bg);color:var(--ink);border:2px solid var(--a1);padding:8px 14px;min-height:44px;cursor:pointer;border-radius:var(--rad)}
+.sel-estilo{padding-right:8px}
+html:not([data-estilo=pausa]) #todo{display:none}
+/* Hero */
+.hero-art{position:relative;height:clamp(200px,30vw,310px);overflow:hidden}
+.art{display:none}
+[data-estilo=pausa] .hero-art::before{content:"";position:absolute;inset:0;background:var(--a1);clip-path:polygon(0 0,100% 0,100% 28%,0 92%)}
+[data-estilo=pausa] .hero-art::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,var(--dots) 1.6px,transparent 2px) 0 0/14px 14px;clip-path:polygon(55% 60%,100% 30%,100% 100%,40% 100%);opacity:.8}
+.stripe{display:none;position:absolute;left:0;right:0;bottom:0;height:7px;background:var(--a2);transform-origin:left;transform:rotate(-3.2deg) translateY(-14px)}
+[data-estilo=pausa] .stripe{display:block}
+.term{display:none;position:absolute;z-index:2;left:max(5vw,16px);top:76px;width:min(440px,80vw);background:#140c26;border:3px solid #140c26;box-shadow:10px 10px 0 var(--a2);transform:rotate(-4deg)}
+[data-estilo=pausa] .term,[data-estilo=terminal] .term{display:block}
+.term .bar{display:flex;gap:6px;padding:8px 10px;background:#2c2252}.term .bar b{width:11px;height:11px;border-radius:50%;background:#ff7a66}.term .bar b+b{background:#c6f24e}.term .bar b+b+b{background:#8a7fd0}
+.term pre{margin:0;padding:12px 14px;color:#c9c4dc;white-space:pre-wrap;font:13px/1.6 var(--fmono)}
+.term .ok{color:#c6f24e}.term .hl{color:#ff7a66}
+[data-estilo=terminal] .term{transform:none;box-shadow:none;border:1px solid var(--line);background:var(--panel2);top:84px;width:min(760px,calc(100% - 2*max(4vw,16px)));left:50%;translate:-50% 0;border-radius:6px}
+[data-estilo=terminal] .term .bar{background:var(--chip)}
+[data-estilo=terminal] .term pre{font-size:15px;color:var(--soft)}
+[data-estilo=terminal] .term .ok{color:var(--a1)}[data-estilo=terminal] .term .hl{color:var(--a2)}
+.cursor{display:inline-block;width:8px;height:15px;background:#c6f24e;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.cursor{animation:none}html{scroll-behavior:auto}body{transition:none}}
+.art svg{position:absolute;inset:auto 0 0 0;top:64px;width:100%;height:calc(100% - 64px)}
+[data-estilo=plano] .art.blue,[data-estilo=circuito] .art.pcb{display:block}
+[data-estilo=plano] .hero-art,[data-estilo=plano] .screen{background-image:linear-gradient(var(--dots) 1px,transparent 1px),linear-gradient(90deg,var(--dots) 1px,transparent 1px);background-size:32px 32px;background-position:-1px -1px}
+[data-estilo=plano] .hero-art{border-bottom:2px solid var(--line)}
+[data-estilo=circuito] .hero-art{border-bottom:2px solid var(--line)}
+[data-estilo=bitacora] .hero-art{height:72px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,16px)}
+.hello{color:var(--soft);font-weight:700;font-size:22px;margin:22px 0 0}
+[data-estilo=terminal] .hello::before{content:"$ echo "}
+h1{margin:4px 0 14px;font-size:var(--hsize)}
+h1 span{display:block}h1 span+span{color:var(--a1);padding-left:.06em}
+[data-estilo=plano] h1 span+span{color:var(--a2)}
+[data-estilo=bitacora] h1{letter-spacing:-.04em}
+.intro{max-width:66ch;font-size:19px;opacity:.92}
+[data-estilo=terminal] .intro,[data-estilo=plano] .intro{font-size:17px}
+.cta{list-style:none;display:flex;flex-wrap:wrap;gap:14px;padding:0;margin:24px 0 30px}
+.cta a{display:inline-flex;align-items:center;min-height:48px;padding:10px 26px;font-weight:700;text-decoration:none;transform:skewX(var(--skew));border:2px solid var(--soft);background:var(--panel);border-radius:var(--rad)}
+.cta a>span{transform:skewX(calc(var(--skew) * -1))}
+.cta li:first-child a{background:var(--a1);color:var(--onA);border-color:var(--a1);box-shadow:6px 6px 0 var(--a2)}
+html:not([data-estilo=pausa]) .cta li:first-child a{box-shadow:none}
+.cta a:hover{border-color:var(--a1);box-shadow:4px 4px 0 var(--a1)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:38px}
+.stat{background:var(--panel);border-left:5px solid var(--a1);padding:16px 18px;box-shadow:6px 6px 0 var(--sh);border-radius:var(--rad)}
+.stat b{display:block;color:var(--a1);text-transform:uppercase;letter-spacing:.1em;font-size:14px}
+[data-estilo=bitacora] .stat{border:1px solid var(--line);box-shadow:none}
+[data-estilo=bitacora] .stat b{text-transform:none;letter-spacing:0;color:var(--a2)}
+[data-estilo=plano] .stat{border:2px solid var(--line);box-shadow:none;background:var(--panel2)}
+.stat span{font-size:18px}
+/* Pause menu */
+.menu{display:none;padding:10px 0 30px}
+body[data-mode=pausa] .menu{display:block}
+.menu::before{content:"";display:block;width:min(340px,70%);height:4px;background:var(--a1);transform:rotate(-2deg);margin:0 0 26px -4vw}
+.menu ol{list-style:none;margin:0;padding:0}
+.menu li{margin:0 0 4px}
+.menu a{display:inline-flex;align-items:center;gap:16px;text-decoration:none;padding:4px 30px 4px 14px;font-size:clamp(34px,6vw,46px)}
+.menu li:nth-child(2) a{margin-left:20px}.menu li:nth-child(3) a{margin-left:32px}.menu li:nth-child(4) a{margin-left:44px}.menu li:nth-child(5) a{margin-left:56px}
+.menu .n{font:700 15px var(--fmono);font-style:normal;color:var(--soft);padding:2px 8px}
+.menu a.sel{background:var(--a1);color:var(--onA);clip-path:polygon(0 0,100% 0,92% 100%,0 100%)}
+.menu a.sel .n{background:var(--a2);color:var(--onA)}
+.keys{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:20px;font-weight:700;color:var(--soft)}
+kbd{font:700 15px var(--fbody);border:2px solid var(--soft);border-radius:5px;padding:2px 9px;background:var(--panel);color:var(--ink)}
+footer{padding:20px 0 30px;color:var(--soft);font-size:15px}
+.endfoot{display:none}
+body[data-mode=todo] .hero footer{display:none}
+body[data-mode=todo] .endfoot{display:block;border-top:1px solid var(--line)}
+/* Screens */
+.screen{padding:84px 0 110px}
+body[data-mode=todo] .screen{padding:64px 0 50px}
+.sec-head{margin-bottom:34px}
+.sec-head h2{margin:14px 0 0;font-size:clamp(42px,8vw,90px);background:var(--panel2);border-left:8px solid var(--a1);padding:20px 26px;transform:skewX(-4deg);box-shadow:12px 12px 0 var(--sh);max-width:880px}
+html:not([data-estilo=pausa]) .sec-head h2{transform:none;box-shadow:none;background:none;border:0;padding:0;font-size:clamp(38px,6.5vw,72px)}
+[data-estilo=terminal] .sec-head h2::before{content:"> ";color:var(--a1)}
+[data-estilo=plano] .sec-head h2{border-bottom:3px double var(--line);padding-bottom:12px}
+[data-estilo=circuito] .sec-head h2{color:var(--a1)}
+.sec-head p{max-width:64ch;color:var(--soft)}
+body[data-mode=pausa] .screen{display:none}
+body[data-mode=pausa]:not([data-screen=menu]) .hero{display:none}
+body[data-mode=pausa] .screen.on{display:block}
+body[data-mode=todo] .bottombar{display:none}
+body[data-mode=todo] .screen{border-top:2px solid var(--line)}
+/* Projects */
+.proj{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);background:var(--panel);margin-bottom:30px;box-shadow:10px 10px 0 var(--sh);border-radius:var(--rad);overflow:hidden}
+[data-estilo=bitacora] .proj{box-shadow:0 1px 0 var(--line),0 10px 30px -18px rgba(30,20,60,.35);border:1px solid var(--line)}
+[data-estilo=plano] .proj{border:2px solid var(--line);box-shadow:none}
+.proj:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
+.proj:nth-child(even) .vis{order:2}
+.vis{position:relative;background:var(--panel2);min-height:280px;padding:26px;display:flex;flex-direction:column;justify-content:center;gap:10px;overflow:hidden}
+.vis::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,var(--line) 1.3px,transparent 1.8px) 0 0/16px 16px;z-index:0;opacity:.8}
+.vis>*{position:relative;z-index:1}
+.vis .note{position:absolute;left:14px;bottom:12px;background:var(--bg);color:var(--soft);font-size:13px;padding:4px 10px;z-index:2;border-radius:var(--rad)}
+.body{padding:26px 28px}
+.body h3{font-size:clamp(32px,4.6vw,48px);margin:14px 0 10px}
+.body p{margin:0 0 12px}
+.role b{color:var(--a1)}
+[data-estilo=plano] .role b{color:var(--a2)}
+.nums,.chips,.links{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.nums li{border:2px solid var(--a2);padding:4px 12px;font-weight:700;font-size:15px;border-radius:var(--rad)}
+.chips li{background:var(--chip);border:1px solid var(--line);padding:3px 10px;font-size:14px;color:var(--soft);border-radius:var(--rad)}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;background:var(--a1);color:var(--onA);font-weight:700;text-decoration:none;border-radius:var(--rad)}
+.links a:hover{box-shadow:4px 4px 0 var(--a2)}
+.private{display:inline-block;margin-top:14px;font-size:14px;color:var(--soft);border:1px dashed var(--soft);padding:6px 12px;border-radius:var(--rad)}
+.bub{max-width:88%;padding:10px 14px;border-radius:14px;font-size:15px;line-height:1.35}
+.bub.in{background:var(--chip);border-bottom-left-radius:2px}
+.bub.out{align-self:flex-end;background:var(--a1);color:var(--onA);border-bottom-right-radius:2px}
+.push{align-self:center;background:var(--ink);color:var(--bg);border-left:6px solid var(--a2);padding:10px 14px;font-size:14px;font-weight:700;box-shadow:6px 6px 0 var(--sh)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.flow span{background:var(--chip);border:2px solid var(--line);padding:8px 12px;font:700 14px var(--fmono);border-radius:var(--rad)}
+.flow span.hot{border-color:var(--a1);color:var(--a1)}
+.flow i{color:var(--a2);font-style:normal;font-weight:700}
+.tickets{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.tickets span{aspect-ratio:1;display:grid;place-items:center;font:700 15px var(--fmono);background:var(--chip);border:2px solid var(--line);border-radius:var(--rad)}
+.tickets .ap{background:var(--a2);color:#111;border-color:var(--a2)}
+.tickets .pg{background:var(--a1);color:var(--onA);border-color:var(--a1)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--soft)}
+.legend b{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;border:1px solid var(--line)}
+.lg-d{background:var(--chip)}.lg-a{background:var(--a2)}.lg-p{background:var(--a1)}
+.timer{font:700 clamp(36px,6vw,52px) var(--fmono);color:var(--a2);line-height:1}
+.mini{width:100%;border-collapse:collapse;font-size:13px}
+.mini th{text-align:left;color:var(--a1);font-weight:700;border-bottom:2px solid var(--line);padding:6px}
+.mini td{border-bottom:1px solid var(--line);padding:6px;color:var(--soft)}
+.more{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:10px;color:var(--soft)}
+/* Experience */
+.xp{list-style:none;padding:0;margin:0 0 40px}
+.xp>li{background:var(--panel);padding:22px 26px 22px 30px;margin-bottom:18px;border-left:5px solid var(--a2);border-radius:var(--rad)}
+[data-estilo=bitacora] .xp>li{border:1px solid var(--line);border-left:5px solid var(--a2)}
+.xp .when{font:700 14px var(--fmono);color:var(--a2)}
+.xp h3{margin:6px 0 2px;font-size:22px}
+.xp .where{color:var(--soft);font-size:15px;margin-bottom:8px}
+.xp ul{margin:8px 0 0;padding-left:20px}.xp ul li{margin-bottom:6px}
+.sub{font-size:clamp(30px,5vw,44px);margin:44px 0 18px}
+.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;list-style:none;padding:0;margin:0}
+.edu li{background:var(--panel);padding:18px 20px;border-top:5px solid var(--a1);border-radius:var(--rad)}
+.edu .when{font:700 13px var(--fmono);color:var(--a1)}
+.edu h4{margin:6px 0 4px;font-size:19px}.edu span{color:var(--soft);font-size:15px}
+.lang{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:22px}
+.lang b{color:var(--a1)}
+/* Thesis */
+.thesis{background:var(--panel);padding:28px;font-size:20px;max-width:900px;border-left:8px solid var(--a2);border-radius:var(--rad);margin:0}
+.facts{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px;max-width:900px}
+.facts li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;background:var(--panel2);padding:14px 18px;border-radius:var(--rad)}
+.facts b{color:var(--a1);text-transform:uppercase;letter-spacing:.08em;font-size:14px;padding-top:2px}
+/* Skills */
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;padding:0;margin:0}
+.skills>li{background:var(--panel);padding:20px 22px;box-shadow:6px 6px 0 var(--sh);border-radius:var(--rad)}
+[data-estilo=bitacora] .skills>li{box-shadow:none;border:1px solid var(--line)}
+.skills h3{margin:0 0 10px;font-size:26px;color:var(--a1)}
+.skills .chips li{font-size:15px;color:var(--ink)}
+/* Contact */
+.contact{list-style:none;padding:0;margin:0;display:grid;gap:14px;max-width:760px}
+.contact a{display:grid;grid-template-columns:130px minmax(0,1fr);align-items:center;gap:12px;text-decoration:none;background:var(--panel);padding:18px 22px;border-left:6px solid var(--a1);font-size:18px;border-radius:var(--rad)}
+.contact a:hover{box-shadow:6px 6px 0 var(--a2)}
+.contact b{font-family:var(--fdisp);font-style:var(--dstyle);font-weight:700;text-transform:var(--dcase);font-size:24px;color:var(--a1)}
+[data-estilo=pausa] .contact b{font-weight:400;font-size:26px}
+.contact span{overflow-wrap:anywhere}
+/* Bottom bar */
+.bottombar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;align-items:center;gap:10px;padding:10px max(2vw,10px);background:linear-gradient(transparent,var(--bg) 35%)}
+body[data-mode=pausa]:not([data-screen=menu]) .bottombar{display:flex}
+.back{display:inline-flex;align-items:center;gap:10px;background:var(--a1);color:var(--onA);font:700 18px var(--fbody);border:0;padding:10px 24px 10px 14px;min-height:48px;cursor:pointer;clip-path:polygon(0 0,100% 0,93% 100%,0 100%)}
+.back kbd{background:transparent;border-color:var(--onA);color:var(--onA)}
+.tabs{margin-left:auto;display:flex;gap:6px}
+.tabs a{display:grid;place-items:center;width:46px;height:46px;background:var(--panel);font:400 24px var(--fdisp);text-decoration:none}
+.tabs a.cur{background:var(--a1);color:var(--onA)}
+.arrows{display:flex;gap:6px}
+.arrows button{width:46px;height:46px;background:var(--bg);color:var(--ink);border:2px solid var(--soft);border-radius:6px;font-size:20px;cursor:pointer}
+@media (max-width:900px){
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .proj,.proj:nth-child(even){grid-template-columns:minmax(0,1fr)}
+ .proj:nth-child(even) .vis{order:0}
+ .vis{min-height:220px}
+ .skills,.edu{grid-template-columns:minmax(0,1fr)}
+ body[data-mode=todo] .topnav{order:3;width:100%}
+ html{scroll-padding-top:150px}
+}
+@media (max-width:600px){
+ body{font-size:16px}
+ .logo{font-size:16px}.logo span{white-space:nowrap}
+ .btn,.sel-estilo{font-size:14px;padding:6px 8px}
+ .term{top:66px}
+ [data-estilo=terminal] .term{top:108px}[data-estilo=terminal] .term pre{font-size:12.5px}
+ [data-estilo=terminal] .hero-art{height:300px}
+ .art svg{top:100px;height:calc(100% - 100px)}
+ .hero-art{height:250px}
+ [data-estilo=bitacora] .hero-art{height:118px}
+ .stats{grid-template-columns:minmax(0,1fr)}
+ .tabs a{width:36px;height:42px;font-size:20px}
+ .arrows{display:none}
+ .back{font-size:15px;padding:8px 16px 8px 10px}
+ .facts li,.contact a{grid-template-columns:minmax(0,1fr)}
+ .tickets{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .menu li a{margin-left:0!important}
+ .body{padding:22px 18px}
+ .vis{padding:20px 16px}
+ .sec-head h2{padding:14px 16px}
+ .screen{padding-top:120px}
+}
+</style>
+</head>
+<body data-mode="pausa" data-screen="menu">
+<a class="skip" href="#contenido">Ir al contenido</a>
+
+<header>
+ <a class="logo" href="#" aria-label="Ivette Pérez, inicio"><i aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M2 17h5v-5h5V7h5V2" fill="none" stroke-width="3"/></svg></i><span>Ivette Pérez</span></a>
+ <nav class="topnav" aria-label="Secciones">
+  <a href="#proyectos">Proyectos</a><a href="#experiencia">Experiencia</a><a href="#tesis">Tesis</a><a href="#habilidades">Habilidades</a><a href="#contacto">Contacto</a>
+ </nav>
+ <div class="tools">
+  <button class="btn" id="todo" type="button">Ver todo</button>
+  <label class="skip" for="estilo">Estilo de la página</label>
+  <select class="sel-estilo" id="estilo" aria-label="Estilo de la página">
+   <option value="pausa">Pausa</option>
+   <option value="terminal">Terminal</option>
+   <option value="plano">Plano</option>
+   <option value="circuito">Circuito</option>
+   <option value="bitacora">Bitácora</option>
+  </select>
+ </div>
+</header>
+
+<main id="contenido">
+ <section class="hero" aria-label="Presentación">
+  <div class="hero-art" aria-hidden="true">
+   <div class="term"><div class="bar"><b></b><b></b><b></b></div>
+<pre>$ python pedidos/app.py
+<span class="ok">✓</span> webhook de Meta conectado
+› cliente: "¿a cómo el kilo de bistec?"
+<span class="hl">🔔 pedido detectado</span> · aviso enviado
+$ <span class="cursor"></span></pre></div>
+   <div class="art blue"><svg viewBox="0 0 1200 240" preserveAspectRatio="xMidYMid meet" fill="none" stroke="#f2f7ff" stroke-width="2" font-family="IBM Plex Mono,monospace" font-size="13">
+    <g transform="translate(560 0)">
+     <rect x="60" y="196" width="140" height="26"/><line x1="40" y1="222" x2="220" y2="222" stroke-width="3"/>
+     <circle cx="130" cy="186" r="16"/><circle cx="130" cy="186" r="4" fill="#f2f7ff"/>
+     <path d="M118 176 L210 70 L232 86 L142 192"/>
+     <circle cx="222" cy="78" r="14"/><circle cx="222" cy="78" r="4" fill="#f2f7ff"/>
+     <path d="M230 66 L350 52 L352 80 L232 92"/>
+     <circle cx="352" cy="66" r="11"/>
+     <path d="M362 58 L392 46 M362 74 L392 86 M392 46 L404 54 M392 86 L404 78"/>
+     <path d="M130 186 L222 78" stroke="#ffd23f" stroke-dasharray="6 5"/>
+     <path d="M30 186 H100 M30 78 H196" stroke-width="1"/><path d="M40 186 V78" stroke-width="1"/>
+     <path d="M36 92 L40 78 L44 92 M36 172 L40 186 L44 172" stroke-width="1"/>
+     <text x="-12" y="136" fill="#f2f7ff" stroke="none">L1 · 140</text>
+     <text x="270" y="40" fill="#ffd23f" stroke="none">J2</text><text x="98" y="160" fill="#ffd23f" stroke="none">J1</text><text x="410" y="70" fill="#ffd23f" stroke="none">PINZA</text>
+    </g>
+    <g transform="translate(1000 150)" stroke-width="1.5"><rect width="190" height="80"/><line x1="0" y1="28" x2="190" y2="28"/><line x1="0" y1="54" x2="190" y2="54"/><line x1="110" y1="54" x2="110" y2="80"/>
+     <text x="10" y="19" fill="#f2f7ff" stroke="none">IVETTE PÉREZ</text><text x="10" y="45" fill="#f2f7ff" stroke="none">MECATRÓNICA + TIC</text><text x="10" y="71" fill="#f2f7ff" stroke="none">ESC 1:1</text><text x="120" y="71" fill="#ffd23f" stroke="none">HOJA 01</text></g>
+   </svg></div>
+   <div class="art pcb"><svg viewBox="0 0 1200 240" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#c98a3c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" font-family="Chakra Petch,sans-serif">
+    <path d="M0 60 H260 L300 100 H520"/><path d="M0 150 H180 L220 190 H520"/><path d="M0 210 H120 L150 180"/>
+    <path d="M680 100 H880 L930 50 H1200"/><path d="M680 150 H820 L870 200 H1200"/><path d="M680 190 H760 L790 220 H1000"/><path d="M1050 120 H1200"/>
+    <path d="M560 40 V0 M600 40 V0 M640 40 V10" stroke-width="4"/>
+    <g fill="#e8b04f" stroke="none"><circle cx="260" cy="60" r="9"/><circle cx="180" cy="150" r="9"/><circle cx="150" cy="180" r="9"/><circle cx="880" cy="100" r="9"/><circle cx="1000" cy="220" r="9"/><circle cx="1050" cy="120" r="9"/><circle cx="820" cy="150" r="9"/></g>
+    <rect x="520" y="40" width="160" height="180" rx="8" fill="#08201a" stroke="#2b6a52" stroke-width="3"/>
+    <g stroke="#e8b04f" stroke-width="4"><path d="M520 70 h-14 M520 110 h-14 M520 150 h-14 M520 190 h-14 M680 70 h14 M680 110 h14 M680 150 h14 M680 190 h14"/></g>
+    <text x="600" y="128" fill="#e8b04f" stroke="none" font-size="26" font-weight="700" text-anchor="middle">IP-26</text>
+    <text x="600" y="158" fill="#a9cbb6" stroke="none" font-size="13" text-anchor="middle">PY · N8N · API</text>
+    <circle cx="536" cy="56" r="4" fill="#a9cbb6" stroke="none"/>
+   </svg></div>
+   <div class="stripe"></div>
+  </div>
+  <div class="wrap">
+   <span class="tag lime"><span>Coatzacoalcos, Veracruz</span></span>
+   <p class="hello">Hola, soy</p>
+   <h1 class="display"><span>Ivette</span><span>Pérez</span></h1>
+   <span class="tag coral"><span>Desarrolladora de software</span></span>
+   <p class="intro">Desarrollo con Python automatizaciones e integraciones que quitan trabajo manual: bots de WhatsApp con IA, flujos en n8n y aplicaciones web para negocios reales. Vengo de la mecatrónica, así que trabajo igual que en un taller: primero entiendo el problema y después elijo la herramienta.</p>
+   <ul class="cta">
+    <li><a href="mailto:ivetteperez2200@gmail.com"><span>Escríbeme</span></a></li>
+    <li><a href="https://www.linkedin.com/in/ivetteperez1" target="_blank" rel="noopener"><span>LinkedIn</span></a></li>
+    <li><a href="https://github.com/IvyGrey22" target="_blank" rel="noopener"><span>GitHub</span></a></li>
+   </ul>
+   <div class="stats">
+    <div class="stat"><b>Experiencia</b><span>Freelance desde enero de 2025</span></div>
+    <div class="stat"><b>En desarrollo</b><span>CRM de WhatsApp con IA para una carnicería</span></div>
+    <div class="stat"><b>Formación</b><span>Ingeniería en Mecatrónica + Lic. en TIC</span></div>
+    <div class="stat"><b>Modalidad</b><span>Remoto, desde Coatzacoalcos</span></div>
+   </div>
+   <nav class="menu" aria-label="Menú">
+    <ol>
+     <li><a href="#proyectos" class="display"><span class="n">01</span>Proyectos</a></li>
+     <li><a href="#experiencia" class="display"><span class="n">02</span>Experiencia</a></li>
+     <li><a href="#tesis" class="display"><span class="n">03</span>Tesis</a></li>
+     <li><a href="#habilidades" class="display"><span class="n">04</span>Habilidades</a></li>
+     <li><a href="#contacto" class="display"><span class="n">05</span>Contacto</a></li>
+    </ol>
+    <div class="keys" aria-hidden="true"><kbd>↑</kbd><kbd>↓</kbd> Elegir <kbd>Enter</kbd> Abrir</div>
+   </nav>
+   <footer>Ivette Pérez, 2026.</footer>
+  </div>
+ </section>
+
+ <!-- 01 PROYECTOS -->
+ <section class="screen" id="proyectos" aria-labelledby="h-proy">
+  <div class="wrap">
+   <div class="sec-head"><span class="tag coral"><span>01 · Proyectos</span></span><h2 class="display" id="h-proy">Lo que he construido</h2></div>
+
+   <article class="proj">
+    <div class="vis" aria-hidden="true">
+     <div class="bub in">Buenas, ¿a cómo el kilo de bistec?</div>
+     <div class="bub out">El bistec está en oferta 🔥. ¿Lo quiere delgado o grueso?</div>
+     <div class="push">🔔 Pedido detectado · cliente nuevo</div>
+     <span class="note">Ilustración del flujo</span>
+    </div>
+    <div class="body">
+     <span class="tag lime"><span>Cliente real · en desarrollo</span></span>
+     <h3 class="display">CRM de WhatsApp con IA</h3>
+     <p>Sistema para una carnicería que vende por WhatsApp. Cada mañana le pide el catálogo al dueño, contesta a los clientes citando solo datos reales, registra pedidos con preferencias (con sal, bistec delgado), cierra el método de pago y la hora de recogida, y publica ofertas con foto en Facebook y WhatsApp. Incluye un panel web instalable para editar precios y una app que avisa al celular cuando un mensaje trae palabras como <em>kilo</em>, <em>precio</em> o <em>pedido</em>.</p>
+     <p class="role"><b>Rol:</b> Lo diseñé y lo construí: flujos de n8n, prompts de los agentes, panel web, app de avisos y despliegue en un VPS con HTTPS.</p>
+     <ul class="nums" aria-label="Cifras"><li>8 flujos de n8n</li><li>5 agentes de IA con revisor</li><li>Difusión en lotes de 20 cada 40 min, solo con opt-in</li></ul>
+     <ul class="chips" aria-label="Tecnologías"><li>Python</li><li>WhatsApp Cloud API</li><li>n8n</li><li>Gemini API</li><li>Webhooks</li><li>PostgreSQL</li><li>Docker Compose</li><li>Caddy</li><li>PWA</li></ul>
+     <ul class="links"><li><a href="https://github.com/IvyGrey22/whatsapp-crm-ia" target="_blank" rel="noopener">Código en GitHub</a></li></ul>
+    </div>
+   </article>
+
+   <article class="proj">
+    <div class="vis" aria-hidden="true">
+     <div class="flow"><span>CV.pdf</span><i>→</i><span>spaCy</span><i>→</i><span>similitud coseno</span><i>→</i><span class="hot">Gemini</span></div>
+     <div class="flow"><i>↳</i><span class="hot">Roles sugeridos</span><span>Ajustes para ATS</span></div>
+     <span class="note">Esquema del análisis</span>
+    </div>
+    <div class="body">
+     <span class="tag lime"><span>Proyecto de titulación · UTSV</span></span>
+     <h3 class="display">CV Optimizer</h3>
+     <p>Una app que audita currículums de perfiles de ingeniería bajo criterios ATS: extrae entidades con spaCy, mide qué tanto se parece el CV a la vacante con similitud de coseno y usa Gemini para sugerir roles y cambios concretos.</p>
+     <p class="role"><b>Rol:</b> La desarrollé durante mis prácticas profesionales en la UTSV (enero a abril de 2026) y resolví su despliegue: dependencias, estructura del paquete y manejo seguro de la API key.</p>
+     <ul class="chips" aria-label="Tecnologías"><li>Python</li><li>Flask</li><li>scikit-learn</li><li>spaCy</li><li>Gemini API</li><li>Render</li><li>Vercel</li></ul>
+     <ul class="links"><li><a href="https://github.com/IvyGrey22/Optimizacion-de-CV-con-IA" target="_blank" rel="noopener">Código en GitHub</a></li></ul>
+    </div>
+   </article>
+
+   <article class="proj">
+    <div class="vis" aria-hidden="true">
+     <div class="tickets"><span>01</span><span class="pg">02</span><span>03</span><span class="ap">04</span><span>05</span><span class="pg">06</span><span>07</span><span>08</span><span class="ap">09</span><span>10</span><span class="pg">11</span><span>12</span></div>
+     <div class="legend"><span><b class="lg-d"></b>Disponible</span><span><b class="lg-a"></b>Apartado</span><span><b class="lg-p"></b>Pagado</span></div>
+     <div class="timer">59:59</div>
+     <span class="note">Datos de demostración</span>
+    </div>
+    <div class="body">
+     <span class="tag lime"><span>Freelance · cliente real</span></span>
+     <h3 class="display">Plataforma de lotería</h3>
+     <p>Venta y apartado de boletos en línea con control de estados: disponible, apartado y pagado. Cada compra o apartado manda un aviso al número del organizador, y si un boleto apartado no se paga en una hora, vuelve a quedar disponible solo.</p>
+     <p class="role"><b>Rol:</b> La construí y la entregué al cliente.</p>
+     <ul class="nums" aria-label="Cifras"><li>Apartado de 1 hora</li><li>Pago con Mercado Pago o transferencia</li></ul>
+     <span class="private">Código privado del cliente</span>
+    </div>
+   </article>
+
+   <article class="proj">
+    <div class="vis" aria-hidden="true">
+     <table class="mini"><thead><tr><th>Material</th><th>Alumno</th><th>Grupo</th><th>Hora</th></tr></thead>
+      <tbody><tr><td>Multímetro</td><td>A. Ramírez</td><td>7°B</td><td>09:15</td></tr><tr><td>Protoboard</td><td>L. Cruz</td><td>4°A</td><td>10:40</td></tr><tr><td>Fuente 30 V</td><td>J. Morales</td><td>7°B</td><td>12:05</td></tr></tbody></table>
+     <span class="note">Datos de demostración</span>
+    </div>
+    <div class="body">
+     <span class="tag lime"><span>Sistema web · UTSV</span></span>
+     <h3 class="display">Inventario de laboratorio</h3>
+     <p>Una app para llevar el inventario del laboratorio de la universidad: lista de materiales disponibles, registro de cada préstamo con hora, alumno, grado, grupo y docente responsable, y solicitudes de material específico hechas por los docentes.</p>
+     <p class="role"><b>Rol:</b> La desarrollé para el laboratorio.</p>
+     <span class="private">Repositorio aún no publicado</span>
+    </div>
+   </article>
+
+   <article class="proj">
+    <div class="vis" aria-hidden="true">
+     <div class="flow"><span class="hot">index.html</span><i>+</i><span>localStorage</span></div>
+     <div class="flow"><span>Vista pública</span><span>Panel de administración</span></div>
+     <div class="flow"><span>0 dependencias externas</span></div>
+    </div>
+    <div class="body">
+     <span class="tag lime"><span>Web autocontenida</span></span>
+     <h3 class="display">App de rifas</h3>
+     <p>Una app de rifas en un solo archivo HTML, con vista pública y panel de administración configurable. Guarda todo en el navegador con localStorage y no depende de nada externo: le quité Firebase y Google Fonts para que funcione sin conexión.</p>
+     <p class="role"><b>Rol:</b> La diseñé y la construí.</p>
+     <ul class="chips" aria-label="Tecnologías"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>localStorage</li></ul>
+     <span class="private">Repositorio aún no publicado</span>
+    </div>
+   </article>
+
+   <article class="proj">
+    <div class="vis" aria-hidden="true">
+     <div class="flow"><span>Cron</span><i>→</i><span>Buscar vacantes</span><i>→</i><span class="hot">Filtrar</span><i>→</i><span>Postular</span></div>
+     <span class="note">Esquema del flujo</span>
+    </div>
+    <div class="body">
+     <span class="tag lime"><span>Automatización personal</span></span>
+     <h3 class="display">JobHunter IA</h3>
+     <p>Un flujo en n8n que busca vacantes y automatiza el proceso de postulación, para no revisar bolsas de trabajo a mano todos los días.</p>
+     <p class="role"><b>Rol:</b> Lo construí para mi propia búsqueda de empleo.</p>
+     <ul class="chips" aria-label="Tecnologías"><li>n8n</li><li>Web scraping</li></ul>
+     <span class="private">Repositorio aún no publicado</span>
+    </div>
+   </article>
+
+   <div class="more"><span>El resto de mis proyectos está en GitHub.</span><ul class="links"><li><a href="https://github.com/IvyGrey22" target="_blank" rel="noopener">Todo el código en GitHub</a></li></ul></div>
+  </div>
+ </section>
+
+ <!-- 02 EXPERIENCIA -->
+ <section class="screen" id="experiencia" aria-labelledby="h-exp">
+  <div class="wrap">
+   <div class="sec-head"><span class="tag coral"><span>02 · Experiencia</span></span><h2 class="display" id="h-exp">Dónde he trabajado</h2></div>
+   <ol class="xp">
+    <li><span class="when">Ene. 2025 – actualidad</span><h3>Desarrolladora de software · Freelance</h3><div class="where">Remoto</div>
+     <ul><li>Construí una plataforma de venta y apartado de boletos para una lotería, con avisos al organizador y liberación automática de boletos no pagados.</li><li>Desarrollo un CRM de WhatsApp con IA para una carnicería, que publica ofertas en Facebook y WhatsApp y avisa al dueño cuando llega un pedido.</li><li>Automatizo flujos con Python, n8n, modelos de lenguaje y la API de Notion para sincronizar datos.</li></ul></li>
+    <li><span class="when">Ene. – abr. 2026</span><h3>Desarrolladora Python e IA · Prácticas profesionales</h3><div class="where">Universidad Tecnológica del Sureste de Veracruz (UTSV)</div>
+     <ul><li>Desarrollé CV Optimizer, una app en Flask que analiza currículums con NLP y la API de Gemini y sugiere cambios para pasar filtros ATS.</li><li>La desplegué en Render y Vercel, y corregí dependencias, la estructura del paquete y el manejo de la API key.</li></ul></li>
+    <li><span class="when">Ene. 2024 – feb. 2025</span><h3>Técnica de soporte, redes e infraestructura operativa · Pizzana</h3><div class="where">Coatzacoalcos, Veracruz</div>
+     <ul><li>Mantuve en operación el sistema de pedidos y comandas (POS) y resolví fallas durante el servicio para que la venta no se detuviera.</li><li>Configuré, monitoreé y diagnostiqué la red local y el sistema de videovigilancia.</li><li>Di mantenimiento preventivo y correctivo a hornos industriales y extractores, con lo que aprendí en mecatrónica.</li></ul></li>
+   </ol>
+   <h3 class="display sub">Estudios e idiomas</h3>
+   <ul class="edu">
+    <li><span class="when">En curso · egreso 2027–2028</span><h4>Licenciatura en Tecnologías de la Información y Comunicación</h4></li>
+    <li><span class="when">Terminada</span><h4>Ingeniería en Mecatrónica</h4><span>Universidad Tecnológica del Sureste de Veracruz</span></li>
+    <li><span class="when">Terminado</span><h4>TSU en Mecatrónica, área Automatización</h4><span>Universidad Tecnológica del Sureste de Veracruz</span></li>
+   </ul>
+   <ul class="lang"><li><b>Inglés:</b> B2. Leo documentación técnica a diario.</li><li><b>Español:</b> nativo.</li></ul>
+  </div>
+ </section>
+
+ <!-- 03 TESIS -->
+ <section class="screen" id="tesis" aria-labelledby="h-tes">
+  <div class="wrap">
+   <div class="sec-head"><span class="tag coral"><span>03 · Tesis</span></span><h2 class="display" id="h-tes">Proyecto de titulación</h2></div>
+   <p class="thesis">Optimización de currículums con inteligencia artificial para perfiles de ingeniería: un sistema que audita el CV bajo estándares ATS y sugiere los puestos con mayor compatibilidad.</p>
+   <ul class="facts">
+    <li><b>Método</b><span>Extracción de entidades con spaCy, similitud de coseno con scikit-learn e inferencia de roles con Gemini.</span></li>
+    <li><b>Entregable</b><span>Aplicación web en Flask y memoria técnica.</span></li>
+    <li><b>Programa</b><span>Ingeniería en Mecatrónica, Universidad Tecnológica del Sureste de Veracruz.</span></li>
+   </ul>
+  </div>
+ </section>
+
+ <!-- 04 HABILIDADES -->
+ <section class="screen" id="habilidades" aria-labelledby="h-hab">
+  <div class="wrap">
+   <div class="sec-head"><span class="tag coral"><span>04 · Habilidades</span></span><h2 class="display" id="h-hab">Con qué trabajo</h2></div>
+   <ul class="skills">
+    <li><h3 class="display">Lenguajes</h3><ul class="chips"><li>Python</li><li>JavaScript</li><li>HTML/CSS</li><li>C++</li><li>Bash</li><li>GNU Octave</li></ul></li>
+    <li><h3 class="display">Back-end y APIs</h3><ul class="chips"><li>Flask</li><li>APIs REST</li><li>Webhooks</li><li>WhatsApp Cloud API</li><li>Twilio</li></ul></li>
+    <li><h3 class="display">Automatización e IA</h3><ul class="chips"><li>n8n</li><li>Gemini API</li><li>spaCy</li><li>scikit-learn</li><li>Playwright</li><li>BeautifulSoup</li></ul></li>
+    <li><h3 class="display">Front-end</h3><ul class="chips"><li>React</li><li>HTML/CSS</li><li>PWA</li><li>localStorage</li></ul></li>
+    <li><h3 class="display">Operación</h3><ul class="chips"><li>Git/GitHub</li><li>GitHub Actions</li><li>Linux (Ubuntu/Debian)</li><li>Render</li><li>Vercel</li><li>VS Code</li></ul></li>
+    <li><h3 class="display">Mecatrónica y redes</h3><ul class="chips"><li>RSLogix / RSLinx</li><li>LogixPro</li><li>Proteus</li><li>FluidSIM</li><li>COSIMIR</li><li>Redes LAN</li><li>CCTV</li></ul></li>
+   </ul>
+  </div>
+ </section>
+
+ <!-- 05 CONTACTO -->
+ <section class="screen" id="contacto" aria-labelledby="h-con">
+  <div class="wrap">
+   <div class="sec-head"><span class="tag coral"><span>05 · Contacto</span></span><h2 class="display" id="h-con">Escríbeme</h2><p>Vivo en Coatzacoalcos, Veracruz. Busco trabajo remoto como desarrolladora de software.</p></div>
+   <ul class="contact">
+    <li><a href="mailto:ivetteperez2200@gmail.com"><b>Correo</b><span>ivetteperez2200@gmail.com</span></a></li>
+    <li><a href="https://www.linkedin.com/in/ivetteperez1" target="_blank" rel="noopener"><b>LinkedIn</b><span>linkedin.com/in/ivetteperez1</span></a></li>
+    <li><a href="https://github.com/IvyGrey22" target="_blank" rel="noopener"><b>GitHub</b><span>github.com/IvyGrey22</span></a></li>
+   </ul>
+  </div>
+ </section>
+</main>
+
+<div class="wrap endfoot"><footer>Ivette Pérez, 2026. </footer></div>
+
+<nav class="bottombar" aria-label="Pantallas">
+ <button class="back" type="button" id="back"><kbd>Esc</kbd> Regresar</button>
+ <div class="tabs">
+  <a href="#proyectos" aria-label="Proyectos">01</a><a href="#experiencia" aria-label="Experiencia">02</a><a href="#tesis" aria-label="Tesis">03</a><a href="#habilidades" aria-label="Habilidades">04</a><a href="#contacto" aria-label="Contacto">05</a>
+ </div>
+ <div class="arrows"><button type="button" id="prev" aria-label="Pantalla anterior">←</button><button type="button" id="next" aria-label="Pantalla siguiente">→</button></div>
+</nav>
+
+<script>
+{
+ const ids=['proyectos','experiencia','tesis','habilidades','contacto'];
+ const estilos=['pausa','terminal','plano','circuito','bitacora'];
+ const colores={pausa:'#0f081e',terminal:'#0a0e0b',plano:'#10407a',circuito:'#0b2a20',bitacora:'#f6f5f1'};
+ const root=document.documentElement, body=document.body;
+ const menuLinks=[...document.querySelectorAll('.menu a')], todoBtn=document.getElementById('todo'), sel=document.getElementById('estilo');
+ const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+ let pick=0, verTodo=store.get('modo')==='todo';
+ const mark=()=>menuLinks.forEach((a,i)=>a.classList.toggle('sel',i===pick));
+ const hash=()=>location.hash.slice(1);
+ const show=()=>{
+  const id=hash(), valid=ids.includes(id), pausa=body.dataset.mode==='pausa';
+  body.dataset.screen=valid?id:'menu';
+  document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id===id));
+  document.querySelectorAll('.tabs a').forEach(a=>a.classList.toggle('cur',a.getAttribute('href')==='#'+id));
+  if(pausa){window.scrollTo(0,0);if(valid)pick=ids.indexOf(id);mark();}
+  else if(valid)requestAnimationFrame(()=>document.getElementById(id).scrollIntoView());
+ };
+ const go=id=>{if(id==='menu'){history.pushState(null,'',location.pathname+location.search);show();}else location.hash=id;};
+ const apply=()=>{
+  const e=root.dataset.estilo;
+  body.dataset.mode=(e==='pausa'&&!verTodo)?'pausa':'todo';
+  todoBtn.textContent=verTodo?'Modo pausa':'Ver todo';
+  const m=document.querySelector('meta[name=theme-color]');if(m)m.content=colores[e];
+  show();
+ };
+ const setEstilo=e=>{
+  if(!estilos.includes(e))e='pausa';
+  root.dataset.estilo=e;sel.value=e;store.set('estilo',e);
+  const u=new URL(location.href);u.searchParams.set('estilo',e);history.replaceState(null,'',u);
+  apply();
+ };
+ sel.addEventListener('change',()=>setEstilo(sel.value));
+ todoBtn.addEventListener('click',()=>{verTodo=!verTodo;store.set('modo',verTodo?'todo':'pausa');apply();});
+ document.getElementById('back').addEventListener('click',()=>go('menu'));
+ document.querySelector('.logo').addEventListener('click',e=>{e.preventDefault();if(body.dataset.mode==='todo'){history.pushState(null,'',location.pathname+location.search);window.scrollTo(0,0);}else go('menu');});
+ const step=d=>{const i=ids.indexOf(body.dataset.screen);go(ids[(i+d+ids.length)%ids.length]);};
+ document.getElementById('prev').addEventListener('click',()=>step(-1));
+ document.getElementById('next').addEventListener('click',()=>step(1));
+ menuLinks.forEach((a,i)=>a.addEventListener('mouseenter',()=>{pick=i;mark();}));
+ window.addEventListener('hashchange',show);
+ window.addEventListener('popstate',show);
+ document.addEventListener('keydown',e=>{
+  if(body.dataset.mode!=='pausa'||e.target.closest('input,textarea,select')||e.altKey||e.ctrlKey||e.metaKey)return;
+  const onMenu=body.dataset.screen==='menu';
+  if(onMenu&&(e.key==='ArrowDown'||e.key==='ArrowUp')){e.preventDefault();pick=(pick+(e.key==='ArrowDown'?1:-1)+ids.length)%ids.length;mark();menuLinks[pick].focus();}
+  else if(onMenu&&e.key==='Enter'&&!e.target.closest('a,button')){go(ids[pick]);}
+  else if(!onMenu&&e.key==='Escape'){go('menu');}
+  else if(!onMenu&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){step(e.key==='ArrowRight'?1:-1);}
+  else if(/^[1-5]$/.test(e.key)){go(ids[+e.key-1]);}
+ });
+ const q=new URLSearchParams(location.search).get('estilo');
+ mark();setEstilo(q||store.get('estilo')||'pausa');
+}
+</script>
+</body>
+</html>
