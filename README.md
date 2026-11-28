@@ -2,7 +2,7 @@
 
 Sitio personal publicado en **https://ivygrey22.github.io**.
 
-Una sola página en HTML y CSS, sin dependencias ni paso de compilación. El diseño gira en torno a un estanque de flores de loto dibujado en SVG, y se adapta a celular, media pantalla y pantalla completa.
+Una sola página en HTML y CSS, sin dependencias ni paso de compilación. Tiene dos estilos que se eligen en el menú de arriba: **Plano** (plano de mecatrónica, azul con brazo robótico acotado) y **Bitácora** (papel claro, índigo y coral). El estilo se guarda en el navegador y también se puede abrir directo con `?estilo=plano` o `?estilo=bitacora`. Se adapta a celular, media pantalla y pantalla completa.
 
 ## Editar
 
