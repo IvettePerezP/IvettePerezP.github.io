@@ -247,11 +247,12 @@ footer{padding:20px 0 30px;color:var(--soft);font-size:15px;border-top:1px solid
     <div class="body">
      <span class="tag lime"><span>Cliente real · en desarrollo</span></span>
      <h3 class="display">CRM de WhatsApp con IA</h3>
-     <p>Sistema para una carnicería que vende por WhatsApp. Cada mañana le pide el catálogo al dueño, contesta a los clientes citando solo datos reales, registra pedidos con preferencias (con sal, bistec delgado), cierra el método de pago y la hora de recogida, y publica ofertas con foto en Facebook y WhatsApp. Incluye un panel web instalable para editar precios y una app que avisa al celular cuando un mensaje trae palabras como <em>kilo</em>, <em>precio</em> o <em>pedido</em>.</p>
-     <p class="role"><b>Rol:</b> Lo diseñé y lo construí: flujos de n8n, prompts de los agentes, panel web, app de avisos y despliegue en un VPS con HTTPS.</p>
+     <p>Nació para una carnicería y ahora se adapta a tiendas, clínicas dentales y consultorios, con el logo y los colores de cada negocio. En consultorios agenda citas solo y manda las urgencias directo al médico.</p>
+     <p>En la carnicería, cada mañana le pide el catálogo al dueño, contesta a los clientes citando solo datos reales, registra pedidos con preferencias (con sal, bistec delgado), cierra el método de pago y la hora de recogida, y publica ofertas con foto en Facebook y WhatsApp. Incluye un panel web instalable para editar precios y una app que avisa al celular cuando un mensaje trae palabras como <em>kilo</em>, <em>precio</em> o <em>pedido</em>.</p>
+     <p class="role"><b>Rol:</b> Lo diseñé y lo construí: flujos de n8n, prompts de los agentes, panel web, app de avisos, bot de citas e instalador para servidor con HTTPS.</p>
      <ul class="nums" aria-label="Cifras"><li>8 flujos de n8n</li><li>5 agentes de IA con revisor</li><li>Difusión en lotes de 20 cada 40 min, solo con opt-in</li></ul>
      <ul class="chips" aria-label="Tecnologías"><li>Python</li><li>WhatsApp Cloud API</li><li>n8n</li><li>Gemini API</li><li>Webhooks</li><li>PostgreSQL</li><li>Docker Compose</li><li>Caddy</li><li>PWA</li></ul>
-     <ul class="links"><li><a href="https://crm-para-negocios.vercel.app" target="_blank" rel="noopener">Probar la demo</a></li><li><a href="https://github.com/IvettePerezP/whatsapp-crm-ia" target="_blank" rel="noopener">Muestra del código</a></li></ul>
+     <ul class="links"><li><a href="https://crm-para-negocios.vercel.app" target="_blank" rel="noopener">Probar la demo</a></li><li><a href="https://github.com/IvettePerezP/whatsapp-crm-ia" target="_blank" rel="noopener">Ver en GitHub</a></li></ul>
     </div>
    </article>
 
@@ -263,27 +264,27 @@ footer{padding:20px 0 30px;color:var(--soft);font-size:15px;border-top:1px solid
     <div class="body">
      <span class="tag lime"><span>Proyecto de titulación · UTSV</span></span>
      <h3 class="display">MimaTuCV</h3>
+     <p><b>Análisis de Compatibilidad Semántica y Optimización de Perfiles Técnicos usando IA</b></p>
      <p>Una app que revisa currículums en PDF o Word, les da un puntaje de 0 a 100 y los compara con vacantes usando similitud de coseno. Con Gemini sugiere puestos y redacta documentos, y también tiene plantillas para crear un CV.</p>
-     <p class="role"><b>Rol:</b> La empecé como CV Optimizer durante mis prácticas profesionales en la UTSV (enero a abril de 2026) y resolví su despliegue: dependencias, estructura del paquete y manejo seguro de la API key.</p>
+     <p class="role"><b>Rol:</b> La empecé durante mis prácticas profesionales en la UTSV (enero a abril de 2026) y resolví su despliegue: dependencias, estructura del paquete y manejo seguro de la API key.</p>
      <ul class="chips" aria-label="Tecnologías"><li>Python</li><li>Flask</li><li>JavaScript</li><li>Gemini API</li><li>Vercel</li></ul>
      <ul class="links"><li><a href="https://mimatucv.vercel.app" target="_blank" rel="noopener">Ver demo</a></li><li><a class="ghost" href="https://github.com/IvettePerezP/Optimizacion-de-CV-con-IA" target="_blank" rel="noopener">Código en GitHub</a></li></ul>
     </div>
    </article>
 
    <article class="proj">
-    <div class="vis" aria-hidden="true">
-     <div class="tickets"><span>01</span><span class="pg">02</span><span>03</span><span class="ap">04</span><span>05</span><span class="pg">06</span><span>07</span><span>08</span><span class="ap">09</span><span>10</span><span class="pg">11</span><span>12</span></div>
-     <div class="legend"><span><b class="lg-d"></b>Disponible</span><span><b class="lg-a"></b>Apartado</span><span><b class="lg-p"></b>Pagado</span></div>
-     <div class="timer">59:59</div>
-     <span class="note">Datos de demostración</span>
+    <div class="vis shot">
+     <img src="img/rifas.webp" width="1160" height="800" loading="lazy" alt="Página de una rifa: premio, precio del boleto, fecha del sorteo y cuadrícula de números con tres elegidos">
+     <span class="note">Captura de la demo</span>
     </div>
     <div class="body">
-     <span class="tag lime"><span>Freelance · cliente real</span></span>
-     <h3 class="display">Plataforma de lotería</h3>
-     <p>Venta y apartado de boletos en línea con control de estados: disponible, apartado y pagado. Cada compra o apartado manda un aviso al número del organizador, y si un boleto apartado no se paga en una hora, vuelve a quedar disponible solo.</p>
-     <p class="role"><b>Rol:</b> La construí y la entregué al cliente.</p>
-     <ul class="nums" aria-label="Cifras"><li>Apartado de 1 hora</li><li>Pago con Mercado Pago o transferencia</li></ul>
-     <span class="private">Código privado del cliente</span>
+     <span class="tag lime"><span>Nació de un cliente real</span></span>
+     <h3 class="display">Rifas en línea</h3>
+     <p>Plataforma para vender y apartar boletos de cualquier rifa. Desde el panel se cambia el premio, la foto, la cantidad de boletos y el precio. Dos personas no pueden quedarse con el mismo número, y si un apartado no se paga a tiempo, se libera solo.</p>
+     <p class="role"><b>Rol:</b> Hice la primera versión para la rifa de un cliente y después la rediseñé para cualquier premio: página, panel, base de datos, pagos y avisos.</p>
+     <ul class="nums" aria-label="Cifras"><li>Hasta 50,000 boletos</li><li>Transferencia o Mercado Pago</li><li>Aviso al celular del organizador</li></ul>
+     <ul class="chips" aria-label="Tecnologías"><li>Python</li><li>Flask</li><li>PostgreSQL</li><li>JavaScript</li><li>Mercado Pago</li><li>Webhooks</li></ul>
+     <ul class="links"><li><a href="https://ivetteperezp.github.io/rifas-en-linea/" target="_blank" rel="noopener">Probar la demo</a></li><li><a class="ghost" href="https://github.com/IvettePerezP/rifas-en-linea" target="_blank" rel="noopener">Ver en GitHub</a></li></ul>
     </div>
    </article>
 
@@ -343,9 +344,9 @@ footer{padding:20px 0 30px;color:var(--soft);font-size:15px;border-top:1px solid
    <div class="sec-head"><span class="tag coral"><span>02 · Experiencia</span></span><h2 class="display" id="h-exp">Dónde he trabajado</h2></div>
    <ol class="xp">
     <li><span class="when">Ene. 2025 – actualidad</span><h3>Desarrolladora de software · Freelance</h3><div class="where">Remoto</div>
-     <ul><li>Construí una plataforma de venta y apartado de boletos para una lotería, con avisos al organizador y liberación automática de boletos no pagados.</li><li>Desarrollo un CRM de WhatsApp con IA para una carnicería, que publica ofertas en Facebook y WhatsApp y avisa al dueño cuando llega un pedido.</li><li>Automatizo flujos con Python, n8n, modelos de lenguaje y la API de Notion para sincronizar datos.</li></ul></li>
+     <ul><li>Construí una plataforma de rifas con apartado de boletos, avisos al organizador y liberación automática de los que no se pagan.</li><li>Desarrollo un CRM de WhatsApp con IA para una carnicería, que publica ofertas en Facebook y WhatsApp y avisa al dueño cuando llega un pedido.</li><li>Automatizo flujos con Python, n8n, modelos de lenguaje y la API de Notion para sincronizar datos.</li></ul></li>
     <li><span class="when">Ene. – abr. 2026</span><h3>Desarrolladora Python e IA · Prácticas profesionales</h3><div class="where">Universidad Tecnológica del Sureste de Veracruz (UTSV)</div>
-     <ul><li>Desarrollé CV Optimizer, una app en Flask que analiza currículums con NLP y la API de Gemini y sugiere cambios para pasar filtros ATS.</li><li>La desplegué en Render y Vercel, y corregí dependencias, la estructura del paquete y el manejo de la API key.</li></ul></li>
+     <ul><li>Desarrollé la primera versión de MimaTuCV, una app en Flask que analiza currículums con NLP y la API de Gemini y sugiere cambios para pasar filtros ATS.</li><li>La desplegué en Render y Vercel, y corregí dependencias, la estructura del paquete y el manejo de la API key.</li></ul></li>
     <li><span class="when">Ene. 2024 – feb. 2025</span><h3>Técnica de soporte, redes e infraestructura operativa · Pizzana</h3><div class="where">Coatzacoalcos, Veracruz</div>
      <ul><li>Mantuve en operación el sistema de pedidos y comandas (POS) y resolví fallas durante el servicio para que la venta no se detuviera.</li><li>Configuré, monitoreé y diagnostiqué la red local y el sistema de videovigilancia.</li><li>Di mantenimiento preventivo y correctivo a hornos industriales y extractores, con lo que aprendí en mecatrónica.</li></ul></li>
    </ol>
@@ -363,7 +364,8 @@ footer{padding:20px 0 30px;color:var(--soft);font-size:15px;border-top:1px solid
  <section class="screen" id="tesis" aria-labelledby="h-tes">
   <div class="wrap">
    <div class="sec-head"><span class="tag coral"><span>03 · Tesis</span></span><h2 class="display" id="h-tes">Proyecto de titulación</h2></div>
-   <p class="thesis">Optimización de currículums con inteligencia artificial para perfiles de ingeniería: un sistema que audita el CV bajo estándares ATS y sugiere los puestos con mayor compatibilidad.</p>
+   <p class="thesis">Análisis de Compatibilidad Semántica y Optimización de Perfiles Técnicos usando IA</p>
+   <p>Hoy es <a href="https://mimatucv.vercel.app" target="_blank" rel="noopener">MimaTuCV</a>: revisa un currículum, le da un puntaje y lo compara con vacantes para mostrar qué tan compatible es.</p>
    <ul class="facts">
     <li><b>Método</b><span>Extracción de entidades con spaCy, similitud de coseno con scikit-learn e inferencia de roles con Gemini.</span></li>
     <li><b>Entregable</b><span>Aplicación web en Flask y memoria técnica.</span></li>
