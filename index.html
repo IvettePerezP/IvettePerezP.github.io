@@ -97,15 +97,15 @@ footer{padding:20px 0 30px;color:var(--soft);font-size:15px;border-top:1px solid
 .links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;background:var(--a1);color:var(--onA);font-weight:700;text-decoration:none;border-radius:var(--rad)}
 .links a:hover{box-shadow:4px 4px 0 var(--a2)}
 .private{display:inline-block;margin-top:14px;font-size:14px;color:var(--soft);border:1px dashed var(--soft);padding:6px 12px;border-radius:var(--rad)}
-.vis.shot{padding:0;justify-content:flex-start;background:var(--panel2)}
-.vis.shot::after{display:none}
-.vis.shot img{display:block;width:100%;height:100%;min-height:280px;object-fit:cover;object-position:top left}
+.vis.shot{align-items:center;min-height:0}
+.vis.shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:min(var(--rad),8px)}
+.vis.shot .note{position:relative;left:auto;bottom:auto}
 .links a.ghost{background:transparent;color:var(--ink);border:2px solid var(--a1)}
 .bub{max-width:88%;padding:10px 14px;border-radius:14px;font-size:15px;line-height:1.35}
 .bub.in{background:var(--chip);border-bottom-left-radius:2px}
 .bub.out{align-self:flex-end;background:var(--a1);color:var(--onA);border-bottom-right-radius:2px}
 .push{align-self:center;background:var(--ink);color:var(--bg);border-left:6px solid var(--a2);padding:10px 14px;font-size:14px;font-weight:700}
-.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px}
 .flow span{background:var(--chip);border:2px solid var(--line);padding:8px 12px;font:700 14px var(--fmono);border-radius:var(--rad)}
 .flow span.hot{border-color:var(--a1);color:var(--a1)}
 .flow i{color:var(--a2);font-style:normal;font-weight:700}
@@ -241,8 +241,8 @@ footer{padding:20px 0 30px;color:var(--soft);font-size:15px;border-top:1px solid
 
    <article class="proj">
     <div class="vis shot">
-     <img src="img/crm.webp" width="1100" height="660" loading="lazy" alt="Panel web del CRM: tabla de productos con precio, oferta, stock, disponibilidad y opciones como bistec delgado o grueso">
-     <span class="note">Panel real · datos de demostración</span>
+     <img src="img/crm.webp?v=2" width="1600" height="1000" loading="lazy" alt="Entrada de la demo del CRM: pregunta si se usará en una carnicería, tienda o pyme, clínica dental o consultorio médico">
+     <span class="note">Pantalla de entrada de la demo</span>
     </div>
     <div class="body">
      <span class="tag lime"><span>Cliente real · en desarrollo</span></span>
@@ -258,8 +258,8 @@ footer{padding:20px 0 30px;color:var(--soft);font-size:15px;border-top:1px solid
 
    <article class="proj">
     <div class="vis shot">
-     <img src="img/cv.webp" width="1160" height="600" loading="lazy" alt="Inicio de MimaTuCV: botón para subir el CV y opción de compararlo con una vacante">
-     <span class="note">Captura de la app en línea</span>
+     <img src="img/cv.webp?v=2" width="1600" height="1000" loading="lazy" alt="Inicio de MimaTuCV: botón para elegir el CV y opción de compararlo con una vacante">
+     <span class="note">Pantalla de entrada de la app</span>
     </div>
     <div class="body">
      <span class="tag lime"><span>Proyecto de titulación · UTSV</span></span>
@@ -274,8 +274,8 @@ footer{padding:20px 0 30px;color:var(--soft);font-size:15px;border-top:1px solid
 
    <article class="proj">
     <div class="vis shot">
-     <img src="img/rifas.webp" width="1160" height="800" loading="lazy" alt="Página de una rifa: premio, precio del boleto, fecha del sorteo y cuadrícula de números con tres elegidos">
-     <span class="note">Captura de la demo</span>
+     <img src="img/rifas.webp?v=2" width="1600" height="1000" loading="lazy" alt="Inicio de la rifa de ejemplo: premio, precio del boleto, fecha del sorteo y números para elegir">
+     <span class="note">Pantalla de entrada de la demo</span>
     </div>
     <div class="body">
      <span class="tag lime"><span>Nació de un cliente real</span></span>
@@ -289,33 +289,17 @@ footer{padding:20px 0 30px;color:var(--soft);font-size:15px;border-top:1px solid
    </article>
 
    <article class="proj">
-    <div class="vis" aria-hidden="true">
-     <table class="mini"><thead><tr><th>Material</th><th>Alumno</th><th>Grupo</th><th>Hora</th></tr></thead>
-      <tbody><tr><td>Multímetro</td><td>A. Ramírez</td><td>7°B</td><td>09:15</td></tr><tr><td>Protoboard</td><td>L. Cruz</td><td>4°A</td><td>10:40</td></tr><tr><td>Fuente 30 V</td><td>J. Morales</td><td>7°B</td><td>12:05</td></tr></tbody></table>
-     <span class="note">Datos de demostración</span>
+    <div class="vis shot">
+     <img src="img/inventario.webp?v=2" width="1600" height="1000" loading="lazy" alt="Inicio del inventario: material por categoría, con las piezas disponibles y las prestadas">
+     <span class="note">Pantalla de entrada de la demo</span>
     </div>
     <div class="body">
      <span class="tag lime"><span>Sistema web · UTSV</span></span>
      <h3 class="display">Inventario de laboratorio</h3>
-     <p>Una app para llevar el inventario del laboratorio de la universidad: lista de materiales disponibles, registro de cada préstamo con hora, alumno, grado, grupo y docente responsable, y solicitudes de material específico hechas por los docentes.</p>
-     <p class="role"><b>Rol:</b> La desarrollé para el laboratorio.</p>
-     <span class="private">Repositorio aún no publicado</span>
-    </div>
-   </article>
-
-   <article class="proj">
-    <div class="vis" aria-hidden="true">
-     <div class="flow"><span class="hot">index.html</span><i>+</i><span>localStorage</span></div>
-     <div class="flow"><span>Vista pública</span><span>Panel de administración</span></div>
-     <div class="flow"><span>0 dependencias externas</span></div>
-    </div>
-    <div class="body">
-     <span class="tag lime"><span>Web autocontenida</span></span>
-     <h3 class="display">App de rifas</h3>
-     <p>Una app de rifas en un solo archivo HTML, con vista pública y panel de administración configurable. Guarda todo en el navegador con localStorage y no depende de nada externo: le quité Firebase y Google Fonts para que funcione sin conexión.</p>
-     <p class="role"><b>Rol:</b> La diseñé y la construí.</p>
-     <ul class="chips" aria-label="Tecnologías"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>localStorage</li></ul>
-     <span class="private">Repositorio aún no publicado</span>
+     <p>Una app para saber qué material hay en el laboratorio y quién lo tiene. Registra cada préstamo con hora, alumno, grado, grupo y docente responsable, marca los atrasados y recibe las solicitudes de material de los docentes.</p>
+     <p class="role"><b>Rol:</b> Hice la primera versión para el laboratorio de la universidad y después la rehíce para cualquier laboratorio: página, panel y base de datos.</p>
+     <ul class="chips" aria-label="Tecnologías"><li>Python</li><li>Flask</li><li>PostgreSQL</li><li>JavaScript</li></ul>
+     <ul class="links"><li><a href="https://ivetteperezp.github.io/inventario-laboratorio/" target="_blank" rel="noopener">Probar la demo</a></li><li><a class="ghost" href="https://github.com/IvettePerezP/inventario-laboratorio" target="_blank" rel="noopener">Ver en GitHub</a></li></ul>
     </div>
    </article>
 
